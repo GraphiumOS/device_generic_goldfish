@@ -28,6 +28,9 @@ PRODUCT_SDK_ADDON_SYS_IMG_SOURCE_PROP := \
 $(call inherit-product, device/generic/goldfish/board/emu64x/details.mk)
 $(call inherit-product, device/generic/goldfish/product/phone.mk)
 
+PRODUCT_PACKAGES += \
+    AutomationApp
+
 PRODUCT_BRAND := Android
 PRODUCT_NAME := sdk_phone64_x86_64
 PRODUCT_DEVICE := emu64x
