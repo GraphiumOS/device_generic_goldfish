@@ -29,7 +29,8 @@ $(call inherit-product, device/generic/goldfish/board/emu64x/details.mk)
 $(call inherit-product, device/generic/goldfish/product/phone.mk)
 
 PRODUCT_PACKAGES += \
-    AutomationApp
+    AutomationApp \
+    Firewall
 
 PRODUCT_BRAND := Android
 PRODUCT_NAME := sdk_phone64_x86_64
